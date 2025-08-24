@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Сбор создан</title>
+</head>
+<body>
+    <h2>Ваш сбор успешно создан!</h2>
+    <p>Название: {{ collect.title }}</p>
+    <p>Повод: {{ collect.get_occasion_display }}</p>
+    <p>Целевая сумма: {% if collect.is_unlimited %}Без ограничения{% else %}{{ collect.target_amount }} руб.{% endif %}</p>
+    <p>Дата завершения: {{ collect.end_datetime }}</p>
+    <br>
+    <p>Спасибо за использование нашей платформы!</p>
+</body>
+</html>
